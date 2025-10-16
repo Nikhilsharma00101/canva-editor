@@ -40,7 +40,7 @@ This project (`canvas-editor`) is a simple, fast canvas editor built with Vite +
 
 Run these commands in PowerShell — exact steps executed up to this point:
 
-```ps
+```
 # 1. Create the project using Vite
 npm create vite@latest canvas-editor -- --template react
 
@@ -69,7 +69,7 @@ npm install firebase fabric react-router-dom react-icons
 
 ## Useful commands
 
-```ps
+```
 # Start dev server
 npm run dev
 
