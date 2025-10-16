@@ -10,7 +10,6 @@
 
 This project (`canvas-editor`) is a simple, fast canvas editor built with Vite + React, using **Fabric.js** for canvas manipulation and **Firebase Firestore** as the backend database. Routing will be handled with `react-router-dom` (for routes like `/canvas/:id`) and icons via `react-icons`.
 
-
 * Use **Vite + React** .
 * Use **Fabric.js** for rich canvas features (drawing, objects, export).
 * Use **Firebase Firestore** as the primary datastore for saving canvas state.
@@ -28,15 +27,7 @@ This project (`canvas-editor`) is a simple, fast canvas editor built with Vite +
 
 ---
 
-## What we’ve done so far
-
-1. Decided on architecture: pure client-side React app (Vite).
-2. Created the Vite project scaffold.
-3. Installed core dependencies.
-
----
-
-## Quickstart (PowerShell)
+## Quickstart 
 
 Run these commands in PowerShell — exact steps executed up to this point:
 
@@ -47,7 +38,7 @@ npm create vite@latest canvas-editor -- --template react
 # When prompted:
 # Project name: canvas-editor
 # Framework: React
-# Variant: JavaScript
+# Variant: Typescript
 
 # 2. Move into project folder
 cd canvas-editor
@@ -79,7 +70,5 @@ npm run build
 # Preview production build
 npm run preview
 ```
-
-
 
 
